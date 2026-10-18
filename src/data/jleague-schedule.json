@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-10-07T12:00:00.000Z",
+  "updatedAt": "2026-10-18T14:30:00.000Z",
   "season": "2026/27",
-  "totalMatches": 1316,
+  "totalMatches": 1317,
   "matches": [
     {
       "date": "2026-08-07",
@@ -440,7 +440,7 @@
     },
     {
       "date": "2026-08-14",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "東京V",
       "away": "柏",
       "stadium": "MUFG国立",
@@ -455,7 +455,7 @@
     },
     {
       "date": "2026-08-15",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "鹿島",
       "away": "名古屋",
       "stadium": "メルスタ",
@@ -470,7 +470,7 @@
     },
     {
       "date": "2026-08-15",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "水戸",
       "away": "G大阪",
       "stadium": "水戸信ス",
@@ -485,7 +485,7 @@
     },
     {
       "date": "2026-08-15",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "秋田",
       "away": "富山",
       "stadium": "ソユスタ",
@@ -500,7 +500,7 @@
     },
     {
       "date": "2026-08-15",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "栃木C",
       "away": "八戸",
       "stadium": "CFS",
@@ -515,7 +515,7 @@
     },
     {
       "date": "2026-08-15",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "岐阜",
       "away": "高知",
       "stadium": "ヒマスタ",
@@ -530,7 +530,7 @@
     },
     {
       "date": "2026-08-15",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "北九州",
       "away": "讃岐",
       "stadium": "ミクスタ",
@@ -545,7 +545,7 @@
     },
     {
       "date": "2026-08-15",
-      "kickoff": "18:30",
+      "kickoff": "18:34",
       "home": "清水",
       "away": "横浜FM",
       "stadium": "アイスタ",
@@ -560,7 +560,7 @@
     },
     {
       "date": "2026-08-15",
-      "kickoff": "18:30",
+      "kickoff": "18:33",
       "home": "藤枝",
       "away": "いわき",
       "stadium": "藤枝サ",
@@ -575,7 +575,7 @@
     },
     {
       "date": "2026-08-15",
-      "kickoff": "18:55",
+      "kickoff": "19:00",
       "home": "岡山",
       "away": "長崎",
       "stadium": "JFEス",
@@ -590,7 +590,7 @@
     },
     {
       "date": "2026-08-15",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "浦和",
       "away": "広島",
       "stadium": "埼玉",
@@ -605,7 +605,7 @@
     },
     {
       "date": "2026-08-15",
-      "kickoff": "19:00",
+      "kickoff": "19:04",
       "home": "千葉",
       "away": "町田",
       "stadium": "フクアリ",
@@ -620,7 +620,7 @@
     },
     {
       "date": "2026-08-15",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "川崎F",
       "away": "京都",
       "stadium": "U等々力",
@@ -635,7 +635,7 @@
     },
     {
       "date": "2026-08-15",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "神戸",
       "away": "FC東京",
       "stadium": "ノエスタ",
@@ -650,7 +650,7 @@
     },
     {
       "date": "2026-08-15",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "福岡",
       "away": "C大阪",
       "stadium": "ベススタ",
@@ -665,7 +665,7 @@
     },
     {
       "date": "2026-08-15",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "仙台",
       "away": "大分",
       "stadium": "ユアスタ",
@@ -680,7 +680,7 @@
     },
     {
       "date": "2026-08-15",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "湘南",
       "away": "山形",
       "stadium": "レモンS",
@@ -695,7 +695,7 @@
     },
     {
       "date": "2026-08-15",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "甲府",
       "away": "宮崎",
       "stadium": "JITス",
@@ -710,7 +710,7 @@
     },
     {
       "date": "2026-08-15",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "新潟",
       "away": "札幌",
       "stadium": "デンカS",
@@ -725,7 +725,7 @@
     },
     {
       "date": "2026-08-15",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "今治",
       "away": "大宮",
       "stadium": "アシさと",
@@ -740,7 +740,7 @@
     },
     {
       "date": "2026-08-15",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "群馬",
       "away": "相模原",
       "stadium": "正田スタ",
@@ -755,7 +755,7 @@
     },
     {
       "date": "2026-08-15",
-      "kickoff": "19:00",
+      "kickoff": "19:33",
       "home": "金沢",
       "away": "福島",
       "stadium": "石川西部",
@@ -770,7 +770,7 @@
     },
     {
       "date": "2026-08-15",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "山口",
       "away": "琉球",
       "stadium": "みらスタ",
@@ -785,7 +785,7 @@
     },
     {
       "date": "2026-08-15",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "熊本",
       "away": "栃木SC",
       "stadium": "えがおS",
@@ -800,7 +800,7 @@
     },
     {
       "date": "2026-08-16",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "横浜FC",
       "away": "磐田",
       "stadium": "MUFG国立",
@@ -815,7 +815,7 @@
     },
     {
       "date": "2026-08-16",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "FC大阪",
       "away": "長野",
       "stadium": "花園",
@@ -830,7 +830,7 @@
     },
     {
       "date": "2026-08-16",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "奈良",
       "away": "鹿児島",
       "stadium": "ロートF",
@@ -845,7 +845,7 @@
     },
     {
       "date": "2026-08-16",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "徳島",
       "away": "鳥栖",
       "stadium": "鳴門大塚",
@@ -860,7 +860,7 @@
     },
     {
       "date": "2026-08-16",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "松本",
       "away": "滋賀",
       "stadium": "サンアル",
@@ -875,7 +875,7 @@
     },
     {
       "date": "2026-08-16",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "愛媛",
       "away": "鳥取",
       "stadium": "ニンスタ",
@@ -1250,7 +1250,7 @@
     },
     {
       "date": "2026-08-21",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "柏",
       "away": "長崎",
       "stadium": "三協F柏",
@@ -1265,7 +1265,7 @@
     },
     {
       "date": "2026-08-21",
-      "kickoff": "19:30",
+      "kickoff": "19:34",
       "home": "FC東京",
       "away": "千葉",
       "stadium": "MUFG国立",
@@ -1280,7 +1280,7 @@
     },
     {
       "date": "2026-08-22",
-      "kickoff": "15:00",
+      "kickoff": "15:04",
       "home": "札幌",
       "away": "大宮",
       "stadium": "プレド",
@@ -1295,7 +1295,7 @@
     },
     {
       "date": "2026-08-22",
-      "kickoff": "17:00",
+      "kickoff": "17:03",
       "home": "八戸",
       "away": "仙台",
       "stadium": "プラスタ",
@@ -1310,7 +1310,7 @@
     },
     {
       "date": "2026-08-22",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "鹿島",
       "away": "福岡",
       "stadium": "メルスタ",
@@ -1325,7 +1325,7 @@
     },
     {
       "date": "2026-08-22",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "秋田",
       "away": "甲府",
       "stadium": "ソユスタ",
@@ -1340,7 +1340,7 @@
     },
     {
       "date": "2026-08-22",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "松本",
       "away": "愛媛",
       "stadium": "サンアル",
@@ -1355,7 +1355,7 @@
     },
     {
       "date": "2026-08-22",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "FC大阪",
       "away": "琉球",
       "stadium": "ミクスタ",
@@ -1370,7 +1370,7 @@
     },
     {
       "date": "2026-08-22",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "奈良",
       "away": "山口",
       "stadium": "ロートF",
@@ -1385,7 +1385,7 @@
     },
     {
       "date": "2026-08-22",
-      "kickoff": "18:30",
+      "kickoff": "18:33",
       "home": "岡山",
       "away": "東京V",
       "stadium": "JFEス",
@@ -1400,7 +1400,7 @@
     },
     {
       "date": "2026-08-22",
-      "kickoff": "18:30",
+      "kickoff": "18:33",
       "home": "富山",
       "away": "今治",
       "stadium": "富山",
@@ -1415,7 +1415,7 @@
     },
     {
       "date": "2026-08-22",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "名古屋",
       "away": "G大阪",
       "stadium": "豊田ス",
@@ -1430,7 +1430,7 @@
     },
     {
       "date": "2026-08-22",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "京都",
       "away": "水戸",
       "stadium": "サンガS",
@@ -1445,7 +1445,7 @@
     },
     {
       "date": "2026-08-22",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "C大阪",
       "away": "清水",
       "stadium": "ハナサカ",
@@ -1460,7 +1460,7 @@
     },
     {
       "date": "2026-08-22",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "山形",
       "away": "横浜FC",
       "stadium": "NDスタ",
@@ -1475,7 +1475,7 @@
     },
     {
       "date": "2026-08-22",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "新潟",
       "away": "藤枝",
       "stadium": "デンカS",
@@ -1490,7 +1490,7 @@
     },
     {
       "date": "2026-08-22",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "磐田",
       "away": "徳島",
       "stadium": "ヤマハ",
@@ -1505,7 +1505,7 @@
     },
     {
       "date": "2026-08-22",
-      "kickoff": "19:00",
+      "kickoff": "19:06",
       "home": "鳥栖",
       "away": "栃木C",
       "stadium": "駅スタ",
@@ -1520,7 +1520,7 @@
     },
     {
       "date": "2026-08-22",
-      "kickoff": "19:00",
+      "kickoff": "19:05",
       "home": "大分",
       "away": "いわき",
       "stadium": "クラド",
@@ -1535,7 +1535,7 @@
     },
     {
       "date": "2026-08-22",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "宮崎",
       "away": "湘南",
       "stadium": "いちご",
@@ -1550,7 +1550,7 @@
     },
     {
       "date": "2026-08-22",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "栃木SC",
       "away": "北九州",
       "stadium": "カンセキ",
@@ -1565,7 +1565,7 @@
     },
     {
       "date": "2026-08-22",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "群馬",
       "away": "滋賀",
       "stadium": "正田スタ",
@@ -1580,7 +1580,7 @@
     },
     {
       "date": "2026-08-22",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "鳥取",
       "away": "福島",
       "stadium": "Axis",
@@ -1595,7 +1595,7 @@
     },
     {
       "date": "2026-08-22",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "熊本",
       "away": "長野",
       "stadium": "えがおS",
@@ -1610,7 +1610,7 @@
     },
     {
       "date": "2026-08-22",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "鹿児島",
       "away": "岐阜",
       "stadium": "白波スタ",
@@ -1625,7 +1625,7 @@
     },
     {
       "date": "2026-08-22",
-      "kickoff": "19:15",
+      "kickoff": "19:20",
       "home": "広島",
       "away": "川崎F",
       "stadium": "Eピース",
@@ -1640,7 +1640,7 @@
     },
     {
       "date": "2026-08-22",
-      "kickoff": "19:30",
+      "kickoff": "19:33",
       "home": "横浜FM",
       "away": "神戸",
       "stadium": "日産ス",
@@ -1655,7 +1655,7 @@
     },
     {
       "date": "2026-08-23",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "相模原",
       "away": "金沢",
       "stadium": "ギオンス",
@@ -1670,7 +1670,7 @@
     },
     {
       "date": "2026-08-23",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "高知",
       "away": "讃岐",
       "stadium": "ギケンス",
@@ -1685,7 +1685,7 @@
     },
     {
       "date": "2026-08-23",
-      "kickoff": "19:30",
+      "kickoff": "19:35",
       "home": "町田",
       "away": "浦和",
       "stadium": "MUFG国立",
@@ -2180,7 +2180,7 @@
     },
     {
       "date": "2026-08-29",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "水戸",
       "away": "町田",
       "stadium": "水戸信ス",
@@ -2195,7 +2195,7 @@
     },
     {
       "date": "2026-08-29",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "G大阪",
       "away": "広島",
       "stadium": "パナスタ",
@@ -2210,7 +2210,7 @@
     },
     {
       "date": "2026-08-29",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "いわき",
       "away": "新潟",
       "stadium": "ハワスタ",
@@ -2225,7 +2225,7 @@
     },
     {
       "date": "2026-08-29",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "栃木C",
       "away": "磐田",
       "stadium": "CFS",
@@ -2240,7 +2240,7 @@
     },
     {
       "date": "2026-08-29",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "福島",
       "away": "奈良",
       "stadium": "とうスタ",
@@ -2255,7 +2255,7 @@
     },
     {
       "date": "2026-08-29",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "岐阜",
       "away": "栃木SC",
       "stadium": "ヒマスタ",
@@ -2270,7 +2270,7 @@
     },
     {
       "date": "2026-08-29",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "讃岐",
       "away": "鹿児島",
       "stadium": "メグスタ",
@@ -2285,7 +2285,7 @@
     },
     {
       "date": "2026-08-29",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "琉球",
       "away": "相模原",
       "stadium": "沖縄県陸",
@@ -2300,7 +2300,7 @@
     },
     {
       "date": "2026-08-29",
-      "kickoff": "18:30",
+      "kickoff": "18:33",
       "home": "清水",
       "away": "柏",
       "stadium": "アイスタ",
@@ -2315,7 +2315,7 @@
     },
     {
       "date": "2026-08-29",
-      "kickoff": "18:30",
+      "kickoff": "18:34",
       "home": "長崎",
       "away": "FC東京",
       "stadium": "ピースタ",
@@ -2330,7 +2330,7 @@
     },
     {
       "date": "2026-08-29",
-      "kickoff": "18:30",
+      "kickoff": "18:33",
       "home": "八戸",
       "away": "秋田",
       "stadium": "プラスタ",
@@ -2345,7 +2345,7 @@
     },
     {
       "date": "2026-08-29",
-      "kickoff": "18:30",
+      "kickoff": "18:33",
       "home": "富山",
       "away": "藤枝",
       "stadium": "富山",
@@ -2360,7 +2360,7 @@
     },
     {
       "date": "2026-08-29",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "浦和",
       "away": "横浜FM",
       "stadium": "埼玉",
@@ -2375,7 +2375,7 @@
     },
     {
       "date": "2026-08-29",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "東京V",
       "away": "鹿島",
       "stadium": "味スタ",
@@ -2390,7 +2390,7 @@
     },
     {
       "date": "2026-08-29",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "川崎F",
       "away": "千葉",
       "stadium": "U等々力",
@@ -2405,7 +2405,7 @@
     },
     {
       "date": "2026-08-29",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "名古屋",
       "away": "岡山",
       "stadium": "豊田ス",
@@ -2420,7 +2420,7 @@
     },
     {
       "date": "2026-08-29",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "京都",
       "away": "福岡",
       "stadium": "サンガS",
@@ -2435,7 +2435,7 @@
     },
     {
       "date": "2026-08-29",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "神戸",
       "away": "C大阪",
       "stadium": "ノエスタ",
@@ -2450,7 +2450,7 @@
     },
     {
       "date": "2026-08-29",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "仙台",
       "away": "宮崎",
       "stadium": "ユアスタ",
@@ -2465,7 +2465,7 @@
     },
     {
       "date": "2026-08-29",
-      "kickoff": "19:00",
+      "kickoff": "19:04",
       "home": "大宮",
       "away": "湘南",
       "stadium": "NACK",
@@ -2480,7 +2480,7 @@
     },
     {
       "date": "2026-08-29",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "横浜FC",
       "away": "鳥栖",
       "stadium": "ニッパツ",
@@ -2495,7 +2495,7 @@
     },
     {
       "date": "2026-08-29",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "甲府",
       "away": "札幌",
       "stadium": "JITス",
@@ -2510,7 +2510,7 @@
     },
     {
       "date": "2026-08-29",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "徳島",
       "away": "大分",
       "stadium": "鳴門大塚",
@@ -2525,7 +2525,7 @@
     },
     {
       "date": "2026-08-29",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "今治",
       "away": "山形",
       "stadium": "アシさと",
@@ -2540,7 +2540,7 @@
     },
     {
       "date": "2026-08-30",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "長野",
       "away": "群馬",
       "stadium": "長野U",
@@ -2555,7 +2555,7 @@
     },
     {
       "date": "2026-08-30",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "北九州",
       "away": "松本",
       "stadium": "ミクスタ",
@@ -2570,7 +2570,7 @@
     },
     {
       "date": "2026-08-30",
-      "kickoff": "18:30",
+      "kickoff": "18:33",
       "home": "滋賀",
       "away": "鳥取",
       "stadium": "ハトスタ",
@@ -2585,7 +2585,7 @@
     },
     {
       "date": "2026-08-30",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "金沢",
       "away": "愛媛",
       "stadium": "石川西部",
@@ -2600,7 +2600,7 @@
     },
     {
       "date": "2026-08-30",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "山口",
       "away": "FC大阪",
       "stadium": "みらスタ",
@@ -2615,7 +2615,7 @@
     },
     {
       "date": "2026-08-30",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "高知",
       "away": "熊本",
       "stadium": "ギケンス",
@@ -2630,7 +2630,7 @@
     },
     {
       "date": "2026-09-02",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "水戸",
       "away": "鹿島",
       "stadium": "水戸信ス",
@@ -2645,7 +2645,7 @@
     },
     {
       "date": "2026-09-02",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "千葉",
       "away": "岡山",
       "stadium": "フクアリ",
@@ -2660,7 +2660,7 @@
     },
     {
       "date": "2026-09-02",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "東京V",
       "away": "神戸",
       "stadium": "味スタ",
@@ -2675,7 +2675,7 @@
     },
     {
       "date": "2026-09-02",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "町田",
       "away": "川崎F",
       "stadium": "Gスタ",
@@ -2690,7 +2690,7 @@
     },
     {
       "date": "2026-09-02",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "横浜FM",
       "away": "京都",
       "stadium": "日産ス",
@@ -2705,7 +2705,7 @@
     },
     {
       "date": "2026-09-02",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "清水",
       "away": "FC東京",
       "stadium": "アイスタ",
@@ -2720,7 +2720,7 @@
     },
     {
       "date": "2026-09-02",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "C大阪",
       "away": "柏",
       "stadium": "ハナサカ",
@@ -2735,7 +2735,7 @@
     },
     {
       "date": "2026-09-02",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "広島",
       "away": "名古屋",
       "stadium": "Eピース",
@@ -2750,7 +2750,7 @@
     },
     {
       "date": "2026-09-02",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "福岡",
       "away": "浦和",
       "stadium": "ベススタ",
@@ -2765,7 +2765,7 @@
     },
     {
       "date": "2026-09-02",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "長崎",
       "away": "G大阪",
       "stadium": "ピースタ",
@@ -2865,7 +2865,9 @@
       "categoryColor": "#8B5CF6",
       "score": {
         "home": 0,
-        "away": 0
+        "away": 0,
+        "pk_home": 3,
+        "pk_away": 1
       }
     },
     {
@@ -3005,7 +3007,7 @@
     },
     {
       "date": "2026-09-05",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "相模原",
       "away": "長野",
       "stadium": "ギオンス",
@@ -3020,7 +3022,7 @@
     },
     {
       "date": "2026-09-05",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "松本",
       "away": "FC大阪",
       "stadium": "サンアル",
@@ -3035,7 +3037,7 @@
     },
     {
       "date": "2026-09-05",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "岐阜",
       "away": "金沢",
       "stadium": "ヒマスタ",
@@ -3050,7 +3052,7 @@
     },
     {
       "date": "2026-09-05",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "讃岐",
       "away": "滋賀",
       "stadium": "メグスタ",
@@ -3065,7 +3067,7 @@
     },
     {
       "date": "2026-09-05",
-      "kickoff": "18:30",
+      "kickoff": "18:33",
       "home": "藤枝",
       "away": "八戸",
       "stadium": "藤枝サ",
@@ -3080,7 +3082,7 @@
     },
     {
       "date": "2026-09-05",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "福岡",
       "away": "水戸",
       "stadium": "ベススタ",
@@ -3095,7 +3097,7 @@
     },
     {
       "date": "2026-09-05",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "山形",
       "away": "甲府",
       "stadium": "NDスタ",
@@ -3110,7 +3112,7 @@
     },
     {
       "date": "2026-09-05",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "湘南",
       "away": "仙台",
       "stadium": "レモンS",
@@ -3125,7 +3127,7 @@
     },
     {
       "date": "2026-09-05",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "徳島",
       "away": "いわき",
       "stadium": "鳴門大塚",
@@ -3140,7 +3142,7 @@
     },
     {
       "date": "2026-09-05",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "鳥栖",
       "away": "宮崎",
       "stadium": "駅スタ",
@@ -3155,7 +3157,7 @@
     },
     {
       "date": "2026-09-05",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "栃木SC",
       "away": "高知",
       "stadium": "カンセキ",
@@ -3170,7 +3172,7 @@
     },
     {
       "date": "2026-09-05",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "群馬",
       "away": "福島",
       "stadium": "正田スタ",
@@ -3185,7 +3187,7 @@
     },
     {
       "date": "2026-09-05",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "鳥取",
       "away": "山口",
       "stadium": "Axis",
@@ -3200,7 +3202,7 @@
     },
     {
       "date": "2026-09-05",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "愛媛",
       "away": "北九州",
       "stadium": "ニンスタ",
@@ -3215,7 +3217,7 @@
     },
     {
       "date": "2026-09-05",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "鹿児島",
       "away": "琉球",
       "stadium": "白波スタ",
@@ -3230,7 +3232,7 @@
     },
     {
       "date": "2026-09-06",
-      "kickoff": "13:00",
+      "kickoff": "13:03",
       "home": "札幌",
       "away": "栃木C",
       "stadium": "札幌厚別",
@@ -3245,7 +3247,7 @@
     },
     {
       "date": "2026-09-06",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "鹿島",
       "away": "浦和",
       "stadium": "メルスタ",
@@ -3260,7 +3262,7 @@
     },
     {
       "date": "2026-09-06",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "千葉",
       "away": "G大阪",
       "stadium": "フクアリ",
@@ -3275,7 +3277,7 @@
     },
     {
       "date": "2026-09-06",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "名古屋",
       "away": "町田",
       "stadium": "豊田ス",
@@ -3290,7 +3292,7 @@
     },
     {
       "date": "2026-09-06",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "岡山",
       "away": "広島",
       "stadium": "JFEス",
@@ -3305,7 +3307,7 @@
     },
     {
       "date": "2026-09-06",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "秋田",
       "away": "大宮",
       "stadium": "ソユスタ",
@@ -3320,7 +3322,7 @@
     },
     {
       "date": "2026-09-06",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "横浜FC",
       "away": "新潟",
       "stadium": "ニッパツ",
@@ -3335,7 +3337,7 @@
     },
     {
       "date": "2026-09-06",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "熊本",
       "away": "奈良",
       "stadium": "えがおS",
@@ -3350,7 +3352,7 @@
     },
     {
       "date": "2026-09-06",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "柏",
       "away": "横浜FM",
       "stadium": "三協F柏",
@@ -3365,7 +3367,7 @@
     },
     {
       "date": "2026-09-06",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "川崎F",
       "away": "清水",
       "stadium": "MUFG国立",
@@ -3380,7 +3382,7 @@
     },
     {
       "date": "2026-09-06",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "C大阪",
       "away": "東京V",
       "stadium": "ハナサカ",
@@ -3395,7 +3397,7 @@
     },
     {
       "date": "2026-09-06",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "神戸",
       "away": "長崎",
       "stadium": "ノエスタ",
@@ -3410,7 +3412,7 @@
     },
     {
       "date": "2026-09-06",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "磐田",
       "away": "富山",
       "stadium": "ヤマハ",
@@ -3425,7 +3427,7 @@
     },
     {
       "date": "2026-09-06",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "大分",
       "away": "今治",
       "stadium": "クラド",
@@ -3440,7 +3442,7 @@
     },
     {
       "date": "2026-09-06",
-      "kickoff": "19:30",
+      "kickoff": "19:33",
       "home": "FC東京",
       "away": "京都",
       "stadium": "味スタ",
@@ -3455,7 +3457,7 @@
     },
     {
       "date": "2026-09-09",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "琉球",
       "away": "北九州",
       "stadium": "沖縄県陸",
@@ -3578,8 +3580,8 @@
       }
     },
     {
-      "date": "2026-09-12",
-      "kickoff": "",
+      "date": "2026-09-11",
+      "kickoff": "19:03",
       "home": "京都",
       "away": "柏",
       "stadium": "サンガS",
@@ -3593,8 +3595,8 @@
       }
     },
     {
-      "date": "2026-09-12",
-      "kickoff": "",
+      "date": "2026-09-11",
+      "kickoff": "19:04",
       "home": "神戸",
       "away": "鹿島",
       "stadium": "ノエスタ",
@@ -3609,11 +3611,11 @@
     },
     {
       "date": "2026-09-12",
-      "kickoff": "18:00",
+      "kickoff": "18:04",
       "home": "水戸",
       "away": "川崎F",
       "stadium": "水戸信ス",
-      "matchday": "第7節第1日",
+      "matchday": "第7節第2日",
       "competition": "J1",
       "category": "J1",
       "categoryColor": "#003087",
@@ -3624,7 +3626,7 @@
     },
     {
       "date": "2026-09-12",
-      "kickoff": "18:00",
+      "kickoff": "18:05",
       "home": "秋田",
       "away": "徳島",
       "stadium": "ソユスタ",
@@ -3639,7 +3641,7 @@
     },
     {
       "date": "2026-09-12",
-      "kickoff": "18:00",
+      "kickoff": "18:04",
       "home": "いわき",
       "away": "横浜FC",
       "stadium": "ハワスタ",
@@ -3654,44 +3656,56 @@
     },
     {
       "date": "2026-09-12",
-      "kickoff": "18:00",
+      "kickoff": "18:05",
       "home": "福島",
       "away": "熊本",
       "stadium": "とうスタ",
       "matchday": "第6節第1日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 1,
+        "away": 2
+      }
     },
     {
       "date": "2026-09-12",
-      "kickoff": "18:00",
+      "kickoff": "18:05",
       "home": "奈良",
       "away": "岐阜",
       "stadium": "ロートF",
       "matchday": "第6節第1日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "date": "2026-09-12",
-      "kickoff": "18:00",
+      "kickoff": "18:05",
       "home": "北九州",
       "away": "鳥取",
       "stadium": "ミクスタ",
       "matchday": "第6節第1日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 2,
+        "away": 4
+      }
     },
     {
       "date": "2026-09-12",
-      "kickoff": "18:30",
+      "kickoff": "18:34",
       "home": "清水",
       "away": "福岡",
       "stadium": "アイスタ",
-      "matchday": "第7節第1日",
+      "matchday": "第7節第2日",
       "competition": "J1",
       "category": "J1",
       "categoryColor": "#003087",
@@ -3702,7 +3716,7 @@
     },
     {
       "date": "2026-09-12",
-      "kickoff": "18:30",
+      "kickoff": "18:35",
       "home": "八戸",
       "away": "湘南",
       "stadium": "プラスタ",
@@ -3717,7 +3731,7 @@
     },
     {
       "date": "2026-09-12",
-      "kickoff": "18:30",
+      "kickoff": "18:35",
       "home": "富山",
       "away": "栃木C",
       "stadium": "富山",
@@ -3732,11 +3746,11 @@
     },
     {
       "date": "2026-09-12",
-      "kickoff": "19:00",
+      "kickoff": "19:05",
       "home": "町田",
       "away": "横浜FM",
       "stadium": "MUFG国立",
-      "matchday": "第7節第1日",
+      "matchday": "第7節第2日",
       "competition": "J1",
       "category": "J1",
       "categoryColor": "#003087",
@@ -3747,11 +3761,11 @@
     },
     {
       "date": "2026-09-12",
-      "kickoff": "19:00",
+      "kickoff": "19:04",
       "home": "G大阪",
       "away": "FC東京",
       "stadium": "パナスタ",
-      "matchday": "第7節第1日",
+      "matchday": "第7節第2日",
       "competition": "J1",
       "category": "J1",
       "categoryColor": "#003087",
@@ -3762,11 +3776,11 @@
     },
     {
       "date": "2026-09-12",
-      "kickoff": "19:00",
+      "kickoff": "19:05",
       "home": "広島",
       "away": "C大阪",
       "stadium": "Eピース",
-      "matchday": "第7節第1日",
+      "matchday": "第7節第2日",
       "competition": "J1",
       "category": "J1",
       "categoryColor": "#003087",
@@ -3777,11 +3791,11 @@
     },
     {
       "date": "2026-09-12",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "長崎",
       "away": "名古屋",
       "stadium": "ピースタ",
-      "matchday": "第7節第1日",
+      "matchday": "第7節第2日",
       "competition": "J1",
       "category": "J1",
       "categoryColor": "#003087",
@@ -3792,7 +3806,7 @@
     },
     {
       "date": "2026-09-12",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "大宮",
       "away": "大分",
       "stadium": "NACK",
@@ -3807,7 +3821,7 @@
     },
     {
       "date": "2026-09-12",
-      "kickoff": "19:00",
+      "kickoff": "19:05",
       "home": "甲府",
       "away": "磐田",
       "stadium": "JITス",
@@ -3822,7 +3836,7 @@
     },
     {
       "date": "2026-09-12",
-      "kickoff": "19:00",
+      "kickoff": "19:04",
       "home": "今治",
       "away": "鳥栖",
       "stadium": "アシさと",
@@ -3837,7 +3851,7 @@
     },
     {
       "date": "2026-09-12",
-      "kickoff": "19:00",
+      "kickoff": "19:05",
       "home": "宮崎",
       "away": "藤枝",
       "stadium": "いちご",
@@ -3852,22 +3866,26 @@
     },
     {
       "date": "2026-09-12",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "山口",
       "away": "群馬",
       "stadium": "みらスタ",
       "matchday": "第6節第1日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 2,
+        "away": 0
+      }
     },
     {
       "date": "2026-09-13",
-      "kickoff": "18:00",
+      "kickoff": "18:04",
       "home": "東京V",
       "away": "千葉",
       "stadium": "味スタ",
-      "matchday": "第7節第2日",
+      "matchday": "第7節第3日",
       "competition": "J1",
       "category": "J1",
       "categoryColor": "#003087",
@@ -3878,7 +3896,7 @@
     },
     {
       "date": "2026-09-13",
-      "kickoff": "18:00",
+      "kickoff": "18:06",
       "home": "仙台",
       "away": "札幌",
       "stadium": "ユアスタ",
@@ -3893,7 +3911,7 @@
     },
     {
       "date": "2026-09-13",
-      "kickoff": "18:00",
+      "kickoff": "18:05",
       "home": "新潟",
       "away": "山形",
       "stadium": "デンカS",
@@ -3908,33 +3926,41 @@
     },
     {
       "date": "2026-09-13",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "松本",
       "away": "相模原",
       "stadium": "サンアル",
       "matchday": "第6節第2日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 1,
+        "away": 3
+      }
     },
     {
       "date": "2026-09-13",
-      "kickoff": "18:00",
+      "kickoff": "18:05",
       "home": "琉球",
       "away": "讃岐",
       "stadium": "沖縄県陸",
       "matchday": "第6節第2日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "date": "2026-09-13",
-      "kickoff": "18:30",
+      "kickoff": "18:33",
       "home": "浦和",
       "away": "岡山",
       "stadium": "埼玉",
-      "matchday": "第7節第2日",
+      "matchday": "第7節第3日",
       "competition": "J1",
       "category": "J1",
       "categoryColor": "#003087",
@@ -3945,51 +3971,67 @@
     },
     {
       "date": "2026-09-13",
-      "kickoff": "18:30",
+      "kickoff": "18:35",
       "home": "滋賀",
       "away": "鹿児島",
       "stadium": "ハトスタ",
       "matchday": "第6節第2日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 1,
+        "away": 2
+      }
     },
     {
       "date": "2026-09-13",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "長野",
       "away": "栃木SC",
       "stadium": "長野U",
       "matchday": "第6節第2日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "date": "2026-09-13",
-      "kickoff": "19:00",
+      "kickoff": "19:04",
       "home": "高知",
       "away": "金沢",
       "stadium": "ギケンス",
       "matchday": "第6節第2日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "date": "2026-09-14",
-      "kickoff": "19:00",
+      "kickoff": "19:05",
       "home": "FC大阪",
       "away": "愛媛",
       "stadium": "花園",
       "matchday": "第6節第3日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "date": "2026-09-18",
-      "kickoff": "13:00",
+      "kickoff": "13:03",
       "home": "八戸",
       "away": "宮崎",
       "stadium": "プラスタ",
@@ -4004,29 +4046,37 @@
     },
     {
       "date": "2026-09-18",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "FC大阪",
       "away": "福島",
       "stadium": "花園",
       "matchday": "第7節第1日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 4,
+        "away": 1
+      }
     },
     {
       "date": "2026-09-18",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "熊本",
       "away": "松本",
       "stadium": "えがおS",
       "matchday": "第7節第1日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "date": "2026-09-19",
-      "kickoff": "",
+      "kickoff": "18:03",
       "home": "川崎F",
       "away": "鹿島",
       "stadium": "U等々力",
@@ -4041,7 +4091,7 @@
     },
     {
       "date": "2026-09-19",
-      "kickoff": "14:00",
+      "kickoff": "14:04",
       "home": "札幌",
       "away": "大分",
       "stadium": "プレド",
@@ -4056,7 +4106,7 @@
     },
     {
       "date": "2026-09-19",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "福岡",
       "away": "広島",
       "stadium": "ベススタ",
@@ -4071,7 +4121,7 @@
     },
     {
       "date": "2026-09-19",
-      "kickoff": "18:30",
+      "kickoff": "18:33",
       "home": "浦和",
       "away": "東京V",
       "stadium": "埼玉",
@@ -4086,7 +4136,7 @@
     },
     {
       "date": "2026-09-19",
-      "kickoff": "18:30",
+      "kickoff": "18:33",
       "home": "清水",
       "away": "千葉",
       "stadium": "アイスタ",
@@ -4101,7 +4151,7 @@
     },
     {
       "date": "2026-09-19",
-      "kickoff": "18:30",
+      "kickoff": "18:33",
       "home": "長崎",
       "away": "C大阪",
       "stadium": "ピースタ",
@@ -4116,7 +4166,7 @@
     },
     {
       "date": "2026-09-19",
-      "kickoff": "18:30",
+      "kickoff": "18:33",
       "home": "藤枝",
       "away": "大宮",
       "stadium": "藤枝サ",
@@ -4131,18 +4181,22 @@
     },
     {
       "date": "2026-09-19",
-      "kickoff": "18:30",
+      "kickoff": "18:33",
       "home": "愛媛",
       "away": "讃岐",
       "stadium": "ニンスタ",
       "matchday": "第7節第2日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "date": "2026-09-19",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "FC東京",
       "away": "名古屋",
       "stadium": "MUFG国立",
@@ -4157,7 +4211,7 @@
     },
     {
       "date": "2026-09-19",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "岡山",
       "away": "京都",
       "stadium": "JFEス",
@@ -4172,7 +4226,7 @@
     },
     {
       "date": "2026-09-19",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "山形",
       "away": "富山",
       "stadium": "NDスタ",
@@ -4187,7 +4241,7 @@
     },
     {
       "date": "2026-09-19",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "横浜FC",
       "away": "今治",
       "stadium": "ニッパツ",
@@ -4202,7 +4256,7 @@
     },
     {
       "date": "2026-09-19",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "湘南",
       "away": "秋田",
       "stadium": "レモンS",
@@ -4217,7 +4271,7 @@
     },
     {
       "date": "2026-09-19",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "甲府",
       "away": "徳島",
       "stadium": "JITス",
@@ -4232,7 +4286,7 @@
     },
     {
       "date": "2026-09-19",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "新潟",
       "away": "磐田",
       "stadium": "デンカS",
@@ -4247,7 +4301,7 @@
     },
     {
       "date": "2026-09-19",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "鳥栖",
       "away": "いわき",
       "stadium": "駅スタ",
@@ -4262,40 +4316,52 @@
     },
     {
       "date": "2026-09-19",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "群馬",
       "away": "高知",
       "stadium": "正田スタ",
       "matchday": "第7節第2日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "date": "2026-09-19",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "鳥取",
       "away": "奈良",
       "stadium": "Axis",
       "matchday": "第7節第2日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 2,
+        "away": 3
+      }
     },
     {
       "date": "2026-09-19",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "鹿児島",
       "away": "栃木SC",
       "stadium": "白波スタ",
       "matchday": "第7節第2日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 3,
+        "away": 1
+      }
     },
     {
       "date": "2026-09-19",
-      "kickoff": "19:30",
+      "kickoff": "19:33",
       "home": "横浜FM",
       "away": "水戸",
       "stadium": "日産ス",
@@ -4310,18 +4376,22 @@
     },
     {
       "date": "2026-09-20",
-      "kickoff": "13:00",
+      "kickoff": "13:03",
       "home": "金沢",
       "away": "山口",
       "stadium": "ゴースタ",
       "matchday": "第7節第3日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 1,
+        "away": 2
+      }
     },
     {
       "date": "2026-09-20",
-      "kickoff": "17:00",
+      "kickoff": "17:03",
       "home": "町田",
       "away": "柏",
       "stadium": "Gスタ",
@@ -4336,7 +4406,7 @@
     },
     {
       "date": "2026-09-20",
-      "kickoff": "17:00",
+      "kickoff": "17:03",
       "home": "G大阪",
       "away": "神戸",
       "stadium": "パナスタ",
@@ -4351,7 +4421,7 @@
     },
     {
       "date": "2026-09-20",
-      "kickoff": "17:00",
+      "kickoff": "17:04",
       "home": "栃木C",
       "away": "仙台",
       "stadium": "CFS",
@@ -4366,51 +4436,67 @@
     },
     {
       "date": "2026-09-20",
-      "kickoff": "17:00",
+      "kickoff": "17:03",
       "home": "相模原",
       "away": "北九州",
       "stadium": "ギオンス",
       "matchday": "第7節第3日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 1,
+        "away": 2
+      }
     },
     {
       "date": "2026-09-20",
-      "kickoff": "17:00",
+      "kickoff": "17:03",
       "home": "長野",
       "away": "岐阜",
       "stadium": "長野U",
       "matchday": "第7節第3日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "date": "2026-09-20",
-      "kickoff": "17:00",
+      "kickoff": "17:03",
       "home": "滋賀",
       "away": "琉球",
       "stadium": "ハトスタ",
       "matchday": "第7節第3日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 3,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-07",
-      "kickoff": "19:00",
-      "home": "サンフレッチェ広島",
+      "kickoff": "18:30",
+      "home": "広島",
       "away": "いわき",
-      "stadium": "エディオンピースウイング広島",
+      "stadium": "ハワスタ",
       "matchday": "3回戦",
       "competition": "天皇杯",
       "category": "天皇杯",
-      "categoryColor": "#FFB800"
+      "categoryColor": "#FFB800",
+      "score": {
+        "home": 4,
+        "away": 0
+      }
     },
     {
       "date": "2026-09-23",
-      "kickoff": "19:00",
+      "kickoff": "17:00",
       "home": "ヴィッセル神戸",
       "away": "鳥栖",
       "stadium": "ノエビアスタジアム神戸",
@@ -4440,40 +4526,52 @@
     },
     {
       "date": "2026-09-26",
-      "kickoff": "13:00",
+      "kickoff": "13:03",
       "home": "金沢",
       "away": "鳥取",
       "stadium": "ゴースタ",
       "matchday": "第8節第1日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 4,
+        "away": 1
+      }
     },
     {
       "date": "2026-09-26",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "山口",
       "away": "相模原",
       "stadium": "SV下関",
       "matchday": "第8節第1日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 2,
+        "away": 2
+      }
     },
     {
       "date": "2026-09-26",
-      "kickoff": "15:00",
+      "kickoff": "15:03",
       "home": "奈良",
       "away": "滋賀",
       "stadium": "ロートF",
       "matchday": "第8節第1日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 4,
+        "away": 1
+      }
     },
     {
       "date": "2026-09-26",
-      "kickoff": "17:00",
+      "kickoff": "17:04",
       "home": "秋田",
       "away": "新潟",
       "stadium": "ソユスタ",
@@ -4488,7 +4586,7 @@
     },
     {
       "date": "2026-09-26",
-      "kickoff": "17:00",
+      "kickoff": "17:04",
       "home": "山形",
       "away": "鳥栖",
       "stadium": "NDスタ",
@@ -4503,7 +4601,7 @@
     },
     {
       "date": "2026-09-26",
-      "kickoff": "17:00",
+      "kickoff": "17:03",
       "home": "いわき",
       "away": "仙台",
       "stadium": "ハワスタ",
@@ -4518,7 +4616,7 @@
     },
     {
       "date": "2026-09-26",
-      "kickoff": "17:00",
+      "kickoff": "17:03",
       "home": "大宮",
       "away": "甲府",
       "stadium": "NACK",
@@ -4533,7 +4631,7 @@
     },
     {
       "date": "2026-09-26",
-      "kickoff": "17:00",
+      "kickoff": "17:03",
       "home": "富山",
       "away": "横浜FC",
       "stadium": "富山",
@@ -4548,7 +4646,7 @@
     },
     {
       "date": "2026-09-26",
-      "kickoff": "17:00",
+      "kickoff": "17:03",
       "home": "磐田",
       "away": "八戸",
       "stadium": "ヤマハ",
@@ -4563,7 +4661,7 @@
     },
     {
       "date": "2026-09-26",
-      "kickoff": "17:00",
+      "kickoff": "17:04",
       "home": "徳島",
       "away": "栃木C",
       "stadium": "鳴門大塚",
@@ -4578,7 +4676,7 @@
     },
     {
       "date": "2026-09-26",
-      "kickoff": "17:00",
+      "kickoff": "17:03",
       "home": "今治",
       "away": "湘南",
       "stadium": "アシさと",
@@ -4593,7 +4691,7 @@
     },
     {
       "date": "2026-09-26",
-      "kickoff": "17:00",
+      "kickoff": "17:04",
       "home": "大分",
       "away": "藤枝",
       "stadium": "クラド",
@@ -4608,7 +4706,7 @@
     },
     {
       "date": "2026-09-26",
-      "kickoff": "17:00",
+      "kickoff": "17:03",
       "home": "宮崎",
       "away": "札幌",
       "stadium": "いちご",
@@ -4623,80 +4721,108 @@
     },
     {
       "date": "2026-09-26",
-      "kickoff": "17:00",
+      "kickoff": "17:03",
       "home": "福島",
       "away": "長野",
       "stadium": "とうスタ",
       "matchday": "第8節第1日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 4,
+        "away": 3
+      }
     },
     {
       "date": "2026-09-26",
-      "kickoff": "17:00",
+      "kickoff": "17:03",
       "home": "栃木SC",
       "away": "松本",
       "stadium": "カンセキ",
       "matchday": "第8節第1日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 1,
+        "away": 2
+      }
     },
     {
       "date": "2026-09-26",
-      "kickoff": "17:00",
+      "kickoff": "17:03",
       "home": "群馬",
       "away": "熊本",
       "stadium": "正田スタ",
       "matchday": "第8節第1日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "date": "2026-09-26",
-      "kickoff": "17:00",
+      "kickoff": "17:03",
       "home": "讃岐",
       "away": "岐阜",
       "stadium": "メグスタ",
       "matchday": "第8節第1日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 3,
+        "away": 4
+      }
     },
     {
       "date": "2026-09-26",
-      "kickoff": "17:00",
+      "kickoff": "17:03",
       "home": "高知",
       "away": "FC大阪",
       "stadium": "ギケンス",
       "matchday": "第8節第1日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 0,
+        "away": 4
+      }
     },
     {
       "date": "2026-09-26",
-      "kickoff": "17:00",
+      "kickoff": "17:03",
       "home": "北九州",
       "away": "鹿児島",
       "stadium": "ミクスタ",
       "matchday": "第8節第1日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "date": "2026-09-26",
-      "kickoff": "17:00",
+      "kickoff": "17:03",
       "home": "琉球",
       "away": "愛媛",
       "stadium": "沖縄県陸",
       "matchday": "第8節第1日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "date": "2026-09-28",
@@ -4970,18 +5096,22 @@
     },
     {
       "date": "2026-10-02",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "滋賀",
       "away": "熊本",
-      "stadium": "●未定●",
+      "stadium": "たけびし",
       "matchday": "第9節第1日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-03",
-      "kickoff": "",
+      "kickoff": "16:03",
       "home": "町田",
       "away": "京都",
       "stadium": "町田GIONスタジアム",
@@ -4991,12 +5121,14 @@
       "categoryColor": "#8B5CF6",
       "score": {
         "home": 0,
-        "away": 0
+        "away": 0,
+        "pk_home": 5,
+        "pk_away": 3
       }
     },
     {
       "date": "2026-10-03",
-      "kickoff": "",
+      "kickoff": "19:03",
       "home": "柏",
       "away": "G大阪",
       "stadium": "三協フロンテア柏スタジアム",
@@ -5011,7 +5143,7 @@
     },
     {
       "date": "2026-10-03",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "新潟",
       "away": "徳島",
       "stadium": "デンカS",
@@ -5026,7 +5158,7 @@
     },
     {
       "date": "2026-10-03",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "藤枝",
       "away": "湘南",
       "stadium": "藤枝サ",
@@ -5041,51 +5173,67 @@
     },
     {
       "date": "2026-10-03",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "松本",
       "away": "鳥取",
       "stadium": "サンアル",
       "matchday": "第9節第2日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-03",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "長野",
       "away": "奈良",
       "stadium": "長野U",
       "matchday": "第9節第2日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-03",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "岐阜",
       "away": "山口",
       "stadium": "ヒマスタ",
       "matchday": "第9節第2日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 0,
+        "away": 2
+      }
     },
     {
       "date": "2026-10-03",
-      "kickoff": "15:00",
+      "kickoff": "15:03",
       "home": "愛媛",
       "away": "群馬",
       "stadium": "ニンスタ",
       "matchday": "第9節第2日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 3,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-03",
-      "kickoff": "16:00",
+      "kickoff": "16:03",
       "home": "甲府",
       "away": "富山",
       "stadium": "JITス",
@@ -5100,7 +5248,7 @@
     },
     {
       "date": "2026-10-03",
-      "kickoff": "17:00",
+      "kickoff": "17:03",
       "home": "栃木C",
       "away": "今治",
       "stadium": "CFS",
@@ -5115,7 +5263,7 @@
     },
     {
       "date": "2026-10-03",
-      "kickoff": "17:00",
+      "kickoff": "17:03",
       "home": "大分",
       "away": "山形",
       "stadium": "クラド",
@@ -5130,40 +5278,52 @@
     },
     {
       "date": "2026-10-03",
-      "kickoff": "17:00",
+      "kickoff": "17:03",
       "home": "相模原",
       "away": "FC大阪",
       "stadium": "ギオンス",
       "matchday": "第9節第2日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-03",
-      "kickoff": "17:00",
+      "kickoff": "17:03",
       "home": "北九州",
       "away": "高知",
       "stadium": "ミクスタ",
       "matchday": "第9節第2日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 2,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-03",
-      "kickoff": "17:00",
+      "kickoff": "17:03",
       "home": "琉球",
       "away": "金沢",
       "stadium": "沖縄県陸",
       "matchday": "第9節第2日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 0,
+        "away": 2
+      }
     },
     {
       "date": "2026-10-04",
-      "kickoff": "13:00",
+      "kickoff": "13:03",
       "home": "札幌",
       "away": "いわき",
       "stadium": "ハコスポ",
@@ -5178,7 +5338,7 @@
     },
     {
       "date": "2026-10-04",
-      "kickoff": "13:00",
+      "kickoff": "13:03",
       "home": "八戸",
       "away": "横浜FC",
       "stadium": "プラスタ",
@@ -5193,7 +5353,7 @@
     },
     {
       "date": "2026-10-04",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "秋田",
       "away": "鳥栖",
       "stadium": "ソユスタ",
@@ -5208,18 +5368,22 @@
     },
     {
       "date": "2026-10-04",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "讃岐",
       "away": "栃木SC",
       "stadium": "メグスタ",
       "matchday": "第9節第3日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-04",
-      "kickoff": "15:00",
+      "kickoff": "15:03",
       "home": "仙台",
       "away": "磐田",
       "stadium": "ユアスタ",
@@ -5234,18 +5398,22 @@
     },
     {
       "date": "2026-10-04",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "鹿児島",
       "away": "福島",
       "stadium": "白波スタ",
       "matchday": "第9節第3日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 3,
+        "away": 2
+      }
     },
     {
       "date": "2026-10-04",
-      "kickoff": "19:00",
+      "kickoff": "19:04",
       "home": "宮崎",
       "away": "大宮",
       "stadium": "いちご",
@@ -5275,7 +5443,7 @@
     },
     {
       "date": "2026-09-23",
-      "kickoff": "19:00",
+      "kickoff": "17:00",
       "home": "鹿島",
       "away": "甲府",
       "stadium": "カシマサッカースタジアム",
@@ -5293,26 +5461,36 @@
       "kickoff": "19:00",
       "home": "鳥取",
       "away": "東京V",
-      "stadium": "Axisバードスタジアム",
+      "stadium": "味スタ",
       "matchday": "3回戦",
       "competition": "天皇杯",
       "category": "天皇杯",
-      "categoryColor": "#FFB800"
+      "categoryColor": "#FFB800",
+      "score": {
+        "home": 0,
+        "away": 0,
+        "pk_home": 3,
+        "pk_away": 4
+      }
     },
     {
       "date": "2026-10-07",
       "kickoff": "19:00",
       "home": "川崎F",
       "away": "宮崎",
-      "stadium": "Uvanceとどろきスタジアム",
+      "stadium": "いちご",
       "matchday": "3回戦",
       "competition": "天皇杯",
       "category": "天皇杯",
-      "categoryColor": "#FFB800"
+      "categoryColor": "#FFB800",
+      "score": {
+        "home": 2,
+        "away": 0
+      }
     },
     {
       "date": "2026-09-23",
-      "kickoff": "19:00",
+      "kickoff": "17:00",
       "home": "G大阪",
       "away": "徳島",
       "stadium": "パナソニックスタジアム吹田",
@@ -5330,26 +5508,34 @@
       "kickoff": "19:00",
       "home": "岡山",
       "away": "千葉",
-      "stadium": "シティライトスタジアム",
+      "stadium": "フクアリ",
       "matchday": "3回戦",
       "competition": "天皇杯",
       "category": "天皇杯",
-      "categoryColor": "#FFB800"
+      "categoryColor": "#FFB800",
+      "score": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-07",
-      "kickoff": "19:00",
+      "kickoff": "18:30",
       "home": "福岡",
       "away": "横浜FC",
-      "stadium": "ベスト電器スタジアム",
+      "stadium": "ニッパツ",
       "matchday": "3回戦",
       "competition": "天皇杯",
       "category": "天皇杯",
-      "categoryColor": "#FFB800"
+      "categoryColor": "#FFB800",
+      "score": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "date": "2026-09-23",
-      "kickoff": "19:00",
+      "kickoff": "17:00",
       "home": "柏",
       "away": "今治",
       "stadium": "三協フロンテア柏スタジアム",
@@ -5367,37 +5553,49 @@
       "kickoff": "19:00",
       "home": "横浜FM",
       "away": "京都産業大",
-      "stadium": "日産スタジアム",
+      "stadium": "日産ス",
       "matchday": "3回戦",
       "competition": "天皇杯",
       "category": "天皇杯",
-      "categoryColor": "#FFB800"
+      "categoryColor": "#FFB800",
+      "score": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-07",
-      "kickoff": "19:00",
+      "kickoff": "18:00",
       "home": "浦和",
       "away": "大宮",
-      "stadium": "埼玉スタジアム2002",
+      "stadium": "NACK",
       "matchday": "3回戦",
       "competition": "天皇杯",
       "category": "天皇杯",
-      "categoryColor": "#FFB800"
+      "categoryColor": "#FFB800",
+      "score": {
+        "home": 3,
+        "away": 2
+      }
     },
     {
       "date": "2026-10-07",
-      "kickoff": "19:00",
+      "kickoff": "18:30",
       "home": "C大阪",
       "away": "鹿児島",
-      "stadium": "ヨドコウ桜スタジアム",
+      "stadium": "ハナサカ",
       "matchday": "3回戦",
       "competition": "天皇杯",
       "category": "天皇杯",
-      "categoryColor": "#FFB800"
+      "categoryColor": "#FFB800",
+      "score": {
+        "home": 2,
+        "away": 0
+      }
     },
     {
       "date": "2026-09-23",
-      "kickoff": "19:00",
+      "kickoff": "17:00",
       "home": "京都",
       "away": "藤枝",
       "stadium": "サンガスタジアム by KYOCERA",
@@ -5415,15 +5613,19 @@
       "kickoff": "19:00",
       "home": "清水",
       "away": "長崎",
-      "stadium": "IAIスタジアム日本平",
+      "stadium": "アイスタ",
       "matchday": "3回戦",
       "competition": "天皇杯",
       "category": "天皇杯",
-      "categoryColor": "#FFB800"
+      "categoryColor": "#FFB800",
+      "score": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "date": "2026-09-23",
-      "kickoff": "19:00",
+      "kickoff": "17:00",
       "home": "町田",
       "away": "栃木C",
       "stadium": "町田GIONスタジアム",
@@ -5441,671 +5643,915 @@
       "kickoff": "19:00",
       "home": "FC東京",
       "away": "湘南",
-      "stadium": "味の素スタジアム",
+      "stadium": "レモンS",
       "matchday": "3回戦",
       "competition": "天皇杯",
       "category": "天皇杯",
-      "categoryColor": "#FFB800"
+      "categoryColor": "#FFB800",
+      "score": {
+        "home": 4,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-09",
-      "kickoff": "18:30",
+      "kickoff": "18:33",
       "home": "相模原",
       "away": "讃岐",
       "stadium": "ギオンス",
       "matchday": "第10節第1日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 3,
+        "away": 2
+      }
     },
     {
       "date": "2026-10-09",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "柏",
       "away": "神戸",
       "stadium": "三協F柏",
       "matchday": "第9節第1日",
       "competition": "J1",
       "category": "J1",
-      "categoryColor": "#003087"
+      "categoryColor": "#003087",
+      "score": {
+        "home": 4,
+        "away": 2
+      }
     },
     {
       "date": "2026-10-09",
-      "kickoff": "19:00",
+      "kickoff": "19:04",
       "home": "鹿島",
       "away": "G大阪",
       "stadium": "メルスタ",
       "matchday": "第9節第1日",
       "competition": "J1",
       "category": "J1",
-      "categoryColor": "#003087"
+      "categoryColor": "#003087",
+      "score": {
+        "home": 2,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-10",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "京都",
       "away": "町田",
       "stadium": "サンガS",
       "matchday": "第9節第2日",
       "competition": "J1",
       "category": "J1",
-      "categoryColor": "#003087"
+      "categoryColor": "#003087",
+      "score": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
-      "date": "2026-10-10",
-      "kickoff": "",
+      "date": "2026-10-09",
+      "kickoff": "19:03",
       "home": "FC大阪",
       "away": "金沢",
-      "stadium": "●未定●",
-      "matchday": "第10節第2日",
+      "stadium": "たけびし",
+      "matchday": "第10節第1日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-10",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "C大阪",
       "away": "横浜FM",
       "stadium": "ハナサカ",
       "matchday": "第9節第2日",
       "competition": "J1",
       "category": "J1",
-      "categoryColor": "#003087"
+      "categoryColor": "#003087",
+      "score": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-10",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "大宮",
       "away": "八戸",
       "stadium": "NACK",
       "matchday": "第10節第1日",
       "competition": "J2",
       "category": "J2",
-      "categoryColor": "#00A651"
+      "categoryColor": "#00A651",
+      "score": {
+        "home": 3,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-10",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "横浜FC",
       "away": "大分",
       "stadium": "ニッパツ",
       "matchday": "第10節第1日",
       "competition": "J2",
       "category": "J2",
-      "categoryColor": "#00A651"
+      "categoryColor": "#00A651",
+      "score": {
+        "home": 1,
+        "away": 2
+      }
     },
     {
       "date": "2026-10-10",
-      "kickoff": "14:00",
+      "kickoff": "14:04",
       "home": "徳島",
       "away": "今治",
       "stadium": "鳴門大塚",
       "matchday": "第10節第1日",
       "competition": "J2",
       "category": "J2",
-      "categoryColor": "#00A651"
+      "categoryColor": "#00A651",
+      "score": {
+        "home": 1,
+        "away": 2
+      }
     },
     {
       "date": "2026-10-10",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "鳥栖",
       "away": "藤枝",
       "stadium": "駅スタ",
       "matchday": "第10節第1日",
       "competition": "J2",
       "category": "J2",
-      "categoryColor": "#00A651"
+      "categoryColor": "#00A651",
+      "score": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-10",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "群馬",
       "away": "琉球",
       "stadium": "正田スタ",
       "matchday": "第10節第2日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-10",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "奈良",
       "away": "北九州",
       "stadium": "ロートF",
       "matchday": "第10節第2日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 2,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-10",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "高知",
       "away": "長野",
       "stadium": "ギケンス",
       "matchday": "第10節第2日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 1,
+        "away": 3
+      }
     },
     {
       "date": "2026-10-10",
-      "kickoff": "15:00",
+      "kickoff": "15:03",
       "home": "FC東京",
       "away": "浦和",
       "stadium": "味スタ",
       "matchday": "第9節第2日",
       "competition": "J1",
       "category": "J1",
-      "categoryColor": "#003087"
+      "categoryColor": "#003087",
+      "score": {
+        "home": 3,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-10",
-      "kickoff": "15:00",
+      "kickoff": "15:03",
       "home": "福岡",
       "away": "岡山",
       "stadium": "ベススタ",
       "matchday": "第9節第2日",
       "competition": "J1",
       "category": "J1",
-      "categoryColor": "#003087"
+      "categoryColor": "#003087",
+      "score": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-10",
-      "kickoff": "16:00",
+      "kickoff": "16:03",
       "home": "甲府",
       "away": "栃木C",
       "stadium": "JITス",
       "matchday": "第10節第1日",
       "competition": "J2",
       "category": "J2",
-      "categoryColor": "#00A651"
+      "categoryColor": "#00A651",
+      "score": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-10",
-      "kickoff": "16:00",
+      "kickoff": "16:03",
       "home": "福島",
       "away": "滋賀",
       "stadium": "とうスタ",
       "matchday": "第10節第2日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 2,
+        "away": 2
+      }
     },
     {
       "date": "2026-10-10",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "磐田",
       "away": "札幌",
       "stadium": "ヤマハ",
       "matchday": "第10節第1日",
       "competition": "J2",
       "category": "J2",
-      "categoryColor": "#00A651"
+      "categoryColor": "#00A651",
+      "score": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-11",
-      "kickoff": "13:05",
+      "kickoff": "13:10",
       "home": "山形",
       "away": "仙台",
       "stadium": "NDスタ",
       "matchday": "第10節第2日",
       "competition": "J2",
       "category": "J2",
-      "categoryColor": "#00A651"
+      "categoryColor": "#00A651",
+      "score": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-11",
-      "kickoff": "13:00",
+      "kickoff": "13:03",
       "home": "松本",
       "away": "鹿児島",
       "stadium": "サンアル",
       "matchday": "第10節第3日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-11",
-      "kickoff": "13:00",
+      "kickoff": "13:03",
       "home": "熊本",
       "away": "愛媛",
       "stadium": "えがおS",
       "matchday": "第10節第3日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 0,
+        "away": 2
+      }
     },
     {
       "date": "2026-10-11",
-      "kickoff": "14:00",
+      "kickoff": "14:04",
       "home": "千葉",
       "away": "長崎",
       "stadium": "フクアリ",
       "matchday": "第9節第3日",
       "competition": "J1",
       "category": "J1",
-      "categoryColor": "#003087"
+      "categoryColor": "#003087",
+      "score": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-11",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "富山",
       "away": "宮崎",
       "stadium": "富山",
       "matchday": "第10節第2日",
       "competition": "J2",
       "category": "J2",
-      "categoryColor": "#00A651"
+      "categoryColor": "#00A651",
+      "score": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-11",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "栃木SC",
       "away": "山口",
       "stadium": "カンセキ",
       "matchday": "第10節第3日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-11",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "鳥取",
       "away": "岐阜",
       "stadium": "ヤジン",
       "matchday": "第10節第3日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-11",
-      "kickoff": "15:00",
+      "kickoff": "15:03",
       "home": "水戸",
       "away": "清水",
       "stadium": "水戸信ス",
       "matchday": "第9節第3日",
       "competition": "J1",
       "category": "J1",
-      "categoryColor": "#003087"
+      "categoryColor": "#003087",
+      "score": {
+        "home": 1,
+        "away": 2
+      }
     },
     {
       "date": "2026-10-11",
-      "kickoff": "15:00",
+      "kickoff": "15:03",
       "home": "東京V",
       "away": "広島",
       "stadium": "味スタ",
       "matchday": "第9節第3日",
       "competition": "J1",
       "category": "J1",
-      "categoryColor": "#003087"
+      "categoryColor": "#003087",
+      "score": {
+        "home": 0,
+        "away": 2
+      }
     },
     {
       "date": "2026-10-11",
-      "kickoff": "15:00",
+      "kickoff": "15:03",
       "home": "いわき",
       "away": "秋田",
       "stadium": "ハワスタ",
       "matchday": "第10節第2日",
       "competition": "J2",
       "category": "J2",
-      "categoryColor": "#00A651"
+      "categoryColor": "#00A651",
+      "score": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-11",
-      "kickoff": "16:00",
+      "kickoff": "16:03",
       "home": "川崎F",
       "away": "名古屋",
       "stadium": "U等々力",
       "matchday": "第9節第3日",
       "competition": "J1",
       "category": "J1",
-      "categoryColor": "#003087"
+      "categoryColor": "#003087",
+      "score": {
+        "home": 1,
+        "away": 2
+      }
     },
     {
       "date": "2026-10-11",
-      "kickoff": "18:00",
+      "kickoff": "18:04",
       "home": "湘南",
       "away": "新潟",
       "stadium": "レモンS",
       "matchday": "第10節第2日",
       "competition": "J2",
       "category": "J2",
-      "categoryColor": "#00A651"
+      "categoryColor": "#00A651",
+      "score": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-17",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "柏",
       "away": "名古屋",
       "stadium": "三協F柏",
       "matchday": "第10節第1日",
       "competition": "J1",
       "category": "J1",
-      "categoryColor": "#003087"
+      "categoryColor": "#003087",
+      "score": {
+        "home": 1,
+        "away": 3
+      }
     },
     {
       "date": "2026-10-17",
-      "kickoff": "13:00",
+      "kickoff": "13:03",
       "home": "清水",
       "away": "G大阪",
       "stadium": "アイスタ",
       "matchday": "第10節第1日",
       "competition": "J1",
       "category": "J1",
-      "categoryColor": "#003087"
+      "categoryColor": "#003087",
+      "score": {
+        "home": 2,
+        "away": 2
+      }
     },
     {
       "date": "2026-10-18",
-      "kickoff": "13:55",
+      "kickoff": "14:01",
       "home": "岡山",
       "away": "神戸",
       "stadium": "JFEス",
       "matchday": "第10節第2日",
       "competition": "J1",
       "category": "J1",
-      "categoryColor": "#003087"
+      "categoryColor": "#003087",
+      "score": {
+        "home": 0,
+        "away": 3
+      }
     },
     {
       "date": "2026-10-17",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "千葉",
       "away": "横浜FM",
       "stadium": "フクアリ",
       "matchday": "第10節第1日",
       "competition": "J1",
       "category": "J1",
-      "categoryColor": "#003087"
+      "categoryColor": "#003087",
+      "score": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-17",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "東京V",
       "away": "FC東京",
       "stadium": "味スタ",
       "matchday": "第10節第1日",
       "competition": "J1",
       "category": "J1",
-      "categoryColor": "#003087"
+      "categoryColor": "#003087",
+      "score": {
+        "home": 0,
+        "away": 4
+      }
     },
     {
       "date": "2026-10-18",
-      "kickoff": "16:00",
+      "kickoff": "16:03",
       "home": "町田",
       "away": "福岡",
       "stadium": "Gスタ",
       "matchday": "第10節第2日",
       "competition": "J1",
       "category": "J1",
-      "categoryColor": "#003087"
+      "categoryColor": "#003087",
+      "score": {
+        "home": 3,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-17",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "広島",
       "away": "京都",
       "stadium": "Eピース",
       "matchday": "第10節第1日",
       "competition": "J1",
       "category": "J1",
-      "categoryColor": "#003087"
+      "categoryColor": "#003087",
+      "score": {
+        "home": 3,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-17",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "札幌",
       "away": "秋田",
       "stadium": "プレド",
       "matchday": "第11節第1日",
       "competition": "J2",
       "category": "J2",
-      "categoryColor": "#00A651"
+      "categoryColor": "#00A651",
+      "score": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-17",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "仙台",
       "away": "徳島",
       "stadium": "ユアスタ",
       "matchday": "第11節第1日",
       "competition": "J2",
       "category": "J2",
-      "categoryColor": "#00A651"
+      "categoryColor": "#00A651",
+      "score": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-17",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "栃木C",
       "away": "横浜FC",
       "stadium": "CFS",
       "matchday": "第11節第1日",
       "competition": "J2",
       "category": "J2",
-      "categoryColor": "#00A651"
+      "categoryColor": "#00A651",
+      "score": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-17",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "藤枝",
       "away": "山形",
       "stadium": "藤枝サ",
       "matchday": "第11節第1日",
       "competition": "J2",
       "category": "J2",
-      "categoryColor": "#00A651"
+      "categoryColor": "#00A651",
+      "score": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-17",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "今治",
       "away": "八戸",
       "stadium": "アシさと",
       "matchday": "第11節第1日",
       "competition": "J2",
       "category": "J2",
-      "categoryColor": "#00A651"
+      "categoryColor": "#00A651",
+      "score": {
+        "home": 3,
+        "away": 3
+      }
     },
     {
       "date": "2026-10-17",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "鳥栖",
       "away": "大宮",
       "stadium": "駅スタ",
       "matchday": "第11節第1日",
       "competition": "J2",
       "category": "J2",
-      "categoryColor": "#00A651"
+      "categoryColor": "#00A651",
+      "score": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-17",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "大分",
       "away": "新潟",
       "stadium": "クラド",
       "matchday": "第11節第1日",
       "competition": "J2",
       "category": "J2",
-      "categoryColor": "#00A651"
+      "categoryColor": "#00A651",
+      "score": {
+        "home": 5,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-17",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "岐阜",
       "away": "福島",
       "stadium": "ヒマスタ",
       "matchday": "第11節第1日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-17",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "鳥取",
       "away": "群馬",
       "stadium": "ヤジン",
       "matchday": "第11節第1日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-17",
-      "kickoff": "14:00",
+      "kickoff": "14:04",
       "home": "北九州",
       "away": "FC大阪",
       "stadium": "ミクスタ",
       "matchday": "第11節第1日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 3,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-17",
-      "kickoff": "15:00",
+      "kickoff": "15:04",
       "home": "鹿島",
       "away": "長崎",
       "stadium": "メルスタ",
       "matchday": "第10節第1日",
       "competition": "J1",
       "category": "J1",
-      "categoryColor": "#003087"
+      "categoryColor": "#003087",
+      "score": {
+        "home": 2,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-17",
-      "kickoff": "15:00",
+      "kickoff": "15:03",
       "home": "C大阪",
       "away": "川崎F",
       "stadium": "ハナサカ",
       "matchday": "第10節第1日",
       "competition": "J1",
       "category": "J1",
-      "categoryColor": "#003087"
+      "categoryColor": "#003087",
+      "score": {
+        "home": 2,
+        "away": 4
+      }
     },
     {
       "date": "2026-10-17",
-      "kickoff": "16:00",
+      "kickoff": "16:03",
       "home": "水戸",
       "away": "浦和",
       "stadium": "水戸信ス",
       "matchday": "第10節第1日",
       "competition": "J1",
       "category": "J1",
-      "categoryColor": "#003087"
+      "categoryColor": "#003087",
+      "score": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-17",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "富山",
       "away": "湘南",
       "stadium": "富山",
       "matchday": "第11節第1日",
       "competition": "J2",
       "category": "J2",
-      "categoryColor": "#00A651"
+      "categoryColor": "#00A651",
+      "score": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-17",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "金沢",
       "away": "奈良",
       "stadium": "ゴースタ",
       "matchday": "第11節第1日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-17",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "鹿児島",
       "away": "愛媛",
       "stadium": "白波スタ",
       "matchday": "第11節第1日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 4,
+        "away": 2
+      }
     },
     {
       "date": "2026-10-17",
-      "kickoff": "18:00",
+      "kickoff": "18:03",
       "home": "琉球",
       "away": "栃木SC",
       "stadium": "沖縄県陸",
       "matchday": "第11節第1日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-17",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "宮崎",
       "away": "磐田",
       "stadium": "いちご",
       "matchday": "第11節第1日",
       "competition": "J2",
       "category": "J2",
-      "categoryColor": "#00A651"
+      "categoryColor": "#00A651",
+      "score": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-18",
-      "kickoff": "13:00",
+      "kickoff": "13:03",
       "home": "いわき",
       "away": "甲府",
       "stadium": "ハワスタ",
       "matchday": "第11節第2日",
       "competition": "J2",
       "category": "J2",
-      "categoryColor": "#00A651"
+      "categoryColor": "#00A651",
+      "score": {
+        "home": 5,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-18",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "滋賀",
       "away": "相模原",
       "stadium": "ハトスタ",
       "matchday": "第11節第2日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 0,
+        "away": 2
+      }
     },
     {
       "date": "2026-10-18",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "山口",
       "away": "高知",
       "stadium": "みらスタ",
       "matchday": "第11節第2日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 2,
+        "away": 0
+      }
     },
     {
       "date": "2026-10-18",
-      "kickoff": "14:00",
+      "kickoff": "14:03",
       "home": "讃岐",
       "away": "熊本",
       "stadium": "メグスタ",
       "matchday": "第11節第2日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 0,
+        "away": 3
+      }
     },
     {
       "date": "2026-10-18",
-      "kickoff": "15:00",
+      "kickoff": "15:04",
       "home": "長野",
       "away": "松本",
       "stadium": "長野U",
       "matchday": "第11節第2日",
       "competition": "J3",
       "category": "J3",
-      "categoryColor": "#E8192C"
+      "categoryColor": "#E8192C",
+      "score": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-21",
@@ -6769,10 +7215,10 @@
     },
     {
       "date": "2026-10-28",
-      "kickoff": "",
-      "home": "TBD",
-      "away": "TBD",
-      "stadium": "",
+      "kickoff": "19:00",
+      "home": "水戸",
+      "away": "C大阪",
+      "stadium": "水戸信ス",
       "matchday": "4回戦",
       "competition": "ルヴァン",
       "category": "ルヴァン",
@@ -6780,10 +7226,10 @@
     },
     {
       "date": "2026-10-28",
-      "kickoff": "",
-      "home": "TBD",
-      "away": "TBD",
-      "stadium": "",
+      "kickoff": "19:00",
+      "home": "横浜FM",
+      "away": "広島",
+      "stadium": "ニッパツ",
       "matchday": "4回戦",
       "competition": "ルヴァン",
       "category": "ルヴァン",
@@ -6791,10 +7237,10 @@
     },
     {
       "date": "2026-10-28",
-      "kickoff": "",
-      "home": "TBD",
-      "away": "TBD",
-      "stadium": "",
+      "kickoff": "19:00",
+      "home": "名古屋",
+      "away": "浦和",
+      "stadium": "豊田ス",
       "matchday": "4回戦",
       "competition": "ルヴァン",
       "category": "ルヴァン",
@@ -6802,10 +7248,10 @@
     },
     {
       "date": "2026-10-28",
-      "kickoff": "",
-      "home": "TBD",
-      "away": "TBD",
-      "stadium": "",
+      "kickoff": "19:00",
+      "home": "鳥栖",
+      "away": "川崎F",
+      "stadium": "駅スタ",
       "matchday": "4回戦",
       "competition": "ルヴァン",
       "category": "ルヴァン",
@@ -6813,7 +7259,7 @@
     },
     {
       "date": "2026-10-31",
-      "kickoff": "",
+      "kickoff": "16:00",
       "home": "柏",
       "away": "浦和",
       "stadium": "三協F柏",
@@ -6824,7 +7270,7 @@
     },
     {
       "date": "2026-10-31",
-      "kickoff": "",
+      "kickoff": "14:00",
       "home": "京都",
       "away": "清水",
       "stadium": "サンガS",
@@ -6835,7 +7281,7 @@
     },
     {
       "date": "2026-10-31",
-      "kickoff": "",
+      "kickoff": "15:00",
       "home": "神戸",
       "away": "名古屋",
       "stadium": "ノエスタ",
@@ -6867,12 +7313,12 @@
       "categoryColor": "#003087"
     },
     {
-      "date": "2026-10-31",
-      "kickoff": "14:00",
+      "date": "2026-11-01",
+      "kickoff": "16:00",
       "home": "町田",
       "away": "G大阪",
       "stadium": "Gスタ",
-      "matchday": "第13節第1日",
+      "matchday": "第13節第2日",
       "competition": "J1",
       "category": "J1",
       "categoryColor": "#003087"
@@ -7066,7 +7512,7 @@
     },
     {
       "date": "2026-10-31",
-      "kickoff": "15:00",
+      "kickoff": "15:05",
       "home": "山口",
       "away": "北九州",
       "stadium": "みらスタ",
@@ -7142,12 +7588,12 @@
       "categoryColor": "#003087"
     },
     {
-      "date": "2026-11-03",
-      "kickoff": "",
+      "date": "2026-11-04",
+      "kickoff": "14:00",
       "home": "FC大阪",
       "away": "熊本",
-      "stadium": "●未定●",
-      "matchday": "第15節第1日",
+      "stadium": "万博",
+      "matchday": "第15節第2日",
       "competition": "J3",
       "category": "J3",
       "categoryColor": "#E8192C"
@@ -7363,7 +7809,7 @@
     },
     {
       "date": "2026-11-07",
-      "kickoff": "",
+      "kickoff": "16:00",
       "home": "柏",
       "away": "川崎F",
       "stadium": "三協F柏",
@@ -8033,19 +8479,19 @@
       "categoryColor": "#003087"
     },
     {
-      "date": "2026-11-21",
-      "kickoff": "",
+      "date": "2026-11-20",
+      "kickoff": "19:00",
       "home": "鹿島",
       "away": "清水",
       "stadium": "メルスタ",
-      "matchday": "第15節第2日",
+      "matchday": "第15節第1日",
       "competition": "J1",
       "category": "J1",
       "categoryColor": "#003087"
     },
     {
       "date": "2026-11-21",
-      "kickoff": "",
+      "kickoff": "14:00",
       "home": "京都",
       "away": "浦和",
       "stadium": "サンガS",
@@ -8055,12 +8501,12 @@
       "categoryColor": "#003087"
     },
     {
-      "date": "2026-11-21",
-      "kickoff": "",
+      "date": "2026-11-20",
+      "kickoff": "19:00",
       "home": "神戸",
       "away": "水戸",
       "stadium": "ノエスタ",
-      "matchday": "第15節第2日",
+      "matchday": "第15節第1日",
       "competition": "J1",
       "category": "J1",
       "categoryColor": "#003087"
@@ -8650,7 +9096,7 @@
     },
     {
       "date": "2026-11-28",
-      "kickoff": "",
+      "kickoff": "16:00",
       "home": "柏",
       "away": "広島",
       "stadium": "三協F柏",
@@ -8661,7 +9107,7 @@
     },
     {
       "date": "2026-11-28",
-      "kickoff": "",
+      "kickoff": "14:00",
       "home": "京都",
       "away": "C大阪",
       "stadium": "サンガS",
@@ -8672,7 +9118,7 @@
     },
     {
       "date": "2026-11-28",
-      "kickoff": "",
+      "kickoff": "15:00",
       "home": "神戸",
       "away": "千葉",
       "stadium": "ノエスタ",
@@ -8682,12 +9128,12 @@
       "categoryColor": "#003087"
     },
     {
-      "date": "2026-11-28",
-      "kickoff": "14:00",
+      "date": "2026-11-29",
+      "kickoff": "16:00",
       "home": "町田",
       "away": "東京V",
       "stadium": "Gスタ",
-      "matchday": "第17節第1日",
+      "matchday": "第17節第2日",
       "competition": "J1",
       "category": "J1",
       "categoryColor": "#003087"
@@ -8737,12 +9183,12 @@
       "categoryColor": "#003087"
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "kickoff": "15:00",
       "home": "川崎F",
       "away": "G大阪",
       "stadium": "U等々力",
-      "matchday": "第17節第1日",
+      "matchday": "第17節第2日",
       "competition": "J1",
       "category": "J1",
       "categoryColor": "#003087"
@@ -8990,12 +9436,12 @@
       "categoryColor": "#003087"
     },
     {
-      "date": "2026-12-05",
-      "kickoff": "",
+      "date": "2026-12-06",
+      "kickoff": "16:00",
       "home": "柏",
       "away": "福岡",
       "stadium": "三協F柏",
-      "matchday": "第18節第2日",
+      "matchday": "第18節第3日",
       "competition": "J1",
       "category": "J1",
       "categoryColor": "#003087"
@@ -9189,7 +9635,7 @@
     },
     {
       "date": "2026-12-06",
-      "kickoff": "14:00",
+      "kickoff": "16:00",
       "home": "町田",
       "away": "岡山",
       "stadium": "Gスタ",
@@ -9310,9 +9756,9 @@
     },
     {
       "date": "2026-12-09",
-      "kickoff": "19:00",
-      "home": "TBD",
-      "away": "TBD",
+      "kickoff": "",
+      "home": "神戸",
+      "away": "清水",
       "stadium": "",
       "matchday": "ラウンド16",
       "competition": "天皇杯",
@@ -9321,9 +9767,9 @@
     },
     {
       "date": "2026-12-09",
-      "kickoff": "19:00",
-      "home": "TBD",
-      "away": "TBD",
+      "kickoff": "",
+      "home": "鹿島",
+      "away": "C大阪",
       "stadium": "",
       "matchday": "ラウンド16",
       "competition": "天皇杯",
@@ -9332,9 +9778,9 @@
     },
     {
       "date": "2026-12-09",
-      "kickoff": "19:00",
-      "home": "TBD",
-      "away": "TBD",
+      "kickoff": "",
+      "home": "横浜FC",
+      "away": "FC東京",
       "stadium": "",
       "matchday": "ラウンド16",
       "competition": "天皇杯",
@@ -9343,9 +9789,9 @@
     },
     {
       "date": "2026-12-09",
-      "kickoff": "19:00",
-      "home": "TBD",
-      "away": "TBD",
+      "kickoff": "",
+      "home": "川崎F",
+      "away": "横浜FM",
       "stadium": "",
       "matchday": "ラウンド16",
       "competition": "天皇杯",
@@ -9354,9 +9800,9 @@
     },
     {
       "date": "2026-12-09",
-      "kickoff": "19:00",
-      "home": "TBD",
-      "away": "TBD",
+      "kickoff": "",
+      "home": "町田",
+      "away": "東京V",
       "stadium": "",
       "matchday": "ラウンド16",
       "competition": "天皇杯",
@@ -9365,9 +9811,9 @@
     },
     {
       "date": "2026-12-09",
-      "kickoff": "19:00",
-      "home": "TBD",
-      "away": "TBD",
+      "kickoff": "",
+      "home": "柏",
+      "away": "岡山",
       "stadium": "",
       "matchday": "ラウンド16",
       "competition": "天皇杯",
@@ -9376,9 +9822,9 @@
     },
     {
       "date": "2026-12-09",
-      "kickoff": "19:00",
-      "home": "TBD",
-      "away": "TBD",
+      "kickoff": "",
+      "home": "京都",
+      "away": "広島",
       "stadium": "",
       "matchday": "ラウンド16",
       "competition": "天皇杯",
@@ -9387,9 +9833,9 @@
     },
     {
       "date": "2026-12-09",
-      "kickoff": "19:00",
-      "home": "TBD",
-      "away": "TBD",
+      "kickoff": "",
+      "home": "G大阪",
+      "away": "浦和",
       "stadium": "",
       "matchday": "ラウンド16",
       "competition": "天皇杯",
@@ -9727,12 +10173,12 @@
       "categoryColor": "#003087"
     },
     {
-      "date": "2026-12-16",
-      "kickoff": "",
+      "date": "2027-04-14",
+      "kickoff": "19:00",
       "home": "京都",
       "away": "神戸",
       "stadium": "サンガS",
-      "matchday": "第16節第2日",
+      "matchday": "第16節第3日",
       "competition": "J1",
       "category": "J1",
       "categoryColor": "#003087"
@@ -9995,7 +10441,7 @@
       "kickoff": "",
       "home": "C大阪",
       "away": "G大阪",
-      "stadium": "●未定●",
+      "stadium": "ヤンマー",
       "matchday": "第21節第1日",
       "competition": "J1",
       "category": "J1",
@@ -10655,7 +11101,7 @@
       "kickoff": "",
       "home": "讃岐",
       "away": "FC大阪",
-      "stadium": "●未定●",
+      "stadium": "メグスタ",
       "matchday": "第24節第1日",
       "competition": "J3",
       "category": "J3",
@@ -10919,7 +11365,7 @@
       "kickoff": "",
       "home": "鳥栖",
       "away": "山形",
-      "stadium": "●未定●",
+      "stadium": "駅スタ",
       "matchday": "第25節第1日",
       "competition": "J2",
       "category": "J2",
@@ -11326,7 +11772,7 @@
       "kickoff": "",
       "home": "鳥栖",
       "away": "今治",
-      "stadium": "●未定●",
+      "stadium": "駅スタ",
       "matchday": "第26節第1日",
       "competition": "J2",
       "category": "J2",
@@ -11425,7 +11871,7 @@
       "kickoff": "",
       "home": "讃岐",
       "away": "高知",
-      "stadium": "●未定●",
+      "stadium": "メグスタ",
       "matchday": "第26節第1日",
       "competition": "J3",
       "category": "J3",
@@ -12140,7 +12586,7 @@
       "kickoff": "",
       "home": "鳥栖",
       "away": "磐田",
-      "stadium": "●未定●",
+      "stadium": "駅スタ",
       "matchday": "第29節第1日",
       "competition": "J2",
       "category": "J2",
@@ -12228,7 +12674,7 @@
       "kickoff": "",
       "home": "讃岐",
       "away": "相模原",
-      "stadium": "●未定●",
+      "stadium": "メグスタ",
       "matchday": "第29節第1日",
       "competition": "J3",
       "category": "J3",
@@ -12470,7 +12916,7 @@
       "kickoff": "",
       "home": "磐田",
       "away": "横浜FC",
-      "stadium": "●未定●",
+      "stadium": "エコパ",
       "matchday": "第30節第1日",
       "competition": "J2",
       "category": "J2",
@@ -12833,7 +13279,7 @@
       "kickoff": "",
       "home": "宮崎",
       "away": "仙台",
-      "stadium": "●未定●",
+      "stadium": "クロスタ",
       "matchday": "第31節第1日",
       "competition": "J2",
       "category": "J2",
@@ -12910,7 +13356,7 @@
       "kickoff": "",
       "home": "鳥取",
       "away": "琉球",
-      "stadium": "●未定●",
+      "stadium": "ヤジン",
       "matchday": "第31節第1日",
       "competition": "J3",
       "category": "J3",
@@ -12921,7 +13367,7 @@
       "kickoff": "",
       "home": "讃岐",
       "away": "北九州",
-      "stadium": "●未定●",
+      "stadium": "メグスタ",
       "matchday": "第31節第1日",
       "competition": "J3",
       "category": "J3",
@@ -14571,7 +15017,7 @@
       "kickoff": "",
       "home": "讃岐",
       "away": "群馬",
-      "stadium": "●未定●",
+      "stadium": "メグスタ",
       "matchday": "第36節第1日",
       "competition": "J3",
       "category": "J3",
@@ -15242,7 +15688,7 @@
       "kickoff": "",
       "home": "讃岐",
       "away": "長野",
-      "stadium": "●未定●",
+      "stadium": "メグスタ",
       "matchday": "第38節第1日",
       "competition": "J3",
       "category": "J3",
@@ -15566,7 +16012,7 @@
       "categoryColor": "#E91E63"
     },
     {
-      "date": "2026-09-26",
+      "date": "2026-09-25",
       "kickoff": "19:30",
       "home": "U-21ウズベキスタン",
       "away": "U-21サウジアラビア",
@@ -15574,7 +16020,11 @@
       "matchday": "男子準々決勝",
       "competition": "アジア大会男子",
       "category": "アジア大会",
-      "categoryColor": "#E91E63"
+      "categoryColor": "#E91E63",
+      "score": {
+        "home": 3,
+        "away": 0
+      }
     },
     {
       "date": "2026-09-26",
@@ -15630,7 +16080,13 @@
       "matchday": "男子3位決定戦",
       "competition": "アジア大会男子",
       "category": "アジア大会",
-      "categoryColor": "#E91E63"
+      "categoryColor": "#E91E63",
+      "score": {
+        "home": 2,
+        "away": 2,
+        "pk_home": 3,
+        "pk_away": 4
+      }
     },
     {
       "date": "2026-10-03",
@@ -15769,91 +16225,136 @@
     },
     {
       "date": "2026-10-14",
-      "kickoff": "18:30",
+      "kickoff": "19:03",
       "home": "横浜FM",
       "away": "清水",
-      "stadium": "日産スタジアム",
+      "stadium": "日産ス",
       "matchday": "3回戦",
       "competition": "ルヴァンカップ",
       "category": "ルヴァン",
-      "categoryColor": "#8B5CF6"
+      "categoryColor": "#8B5CF6",
+      "score": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-14",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "松本",
       "away": "広島",
       "stadium": "サンアル",
       "matchday": "3回戦",
       "competition": "ルヴァンカップ",
       "category": "ルヴァン",
-      "categoryColor": "#8B5CF6"
+      "categoryColor": "#8B5CF6",
+      "score": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-14",
-      "kickoff": "19:00",
+      "kickoff": "18:33",
       "home": "横浜FC",
       "away": "浦和",
       "stadium": "ニッパツ",
       "matchday": "3回戦",
       "competition": "ルヴァンカップ",
       "category": "ルヴァン",
-      "categoryColor": "#8B5CF6"
+      "categoryColor": "#8B5CF6",
+      "score": {
+        "home": 0,
+        "away": 4
+      }
     },
     {
       "date": "2026-10-14",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "名古屋",
       "away": "岡山",
-      "stadium": "豊田",
+      "stadium": "ヒマスタ",
       "matchday": "3回戦",
       "competition": "ルヴァンカップ",
       "category": "ルヴァン",
-      "categoryColor": "#8B5CF6"
+      "categoryColor": "#8B5CF6",
+      "score": {
+        "home": 3,
+        "away": 3,
+        "pk_home": 4,
+        "pk_away": 3
+      }
     },
     {
       "date": "2026-10-14",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "磐田",
       "away": "川崎F",
       "stadium": "ヤマハ",
       "matchday": "3回戦",
       "competition": "ルヴァンカップ",
       "category": "ルヴァン",
-      "categoryColor": "#8B5CF6"
+      "categoryColor": "#8B5CF6",
+      "score": {
+        "home": 0,
+        "away": 4
+      }
     },
     {
       "date": "2026-10-14",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "鳥栖",
       "away": "福岡",
       "stadium": "駅スタ",
       "matchday": "3回戦",
       "competition": "ルヴァンカップ",
       "category": "ルヴァン",
-      "categoryColor": "#8B5CF6"
+      "categoryColor": "#8B5CF6",
+      "score": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "date": "2026-10-14",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "鳥取",
       "away": "C大阪",
       "stadium": "Axis",
       "matchday": "3回戦",
       "competition": "ルヴァンカップ",
       "category": "ルヴァン",
-      "categoryColor": "#8B5CF6"
+      "categoryColor": "#8B5CF6",
+      "score": {
+        "home": 2,
+        "away": 3
+      }
     },
     {
       "date": "2026-10-14",
-      "kickoff": "19:00",
+      "kickoff": "19:03",
       "home": "水戸",
       "away": "FC東京",
       "stadium": "Ksスタ",
       "matchday": "3回戦",
       "competition": "ルヴァンカップ",
       "category": "ルヴァン",
-      "categoryColor": "#8B5CF6"
+      "categoryColor": "#8B5CF6",
+      "score": {
+        "home": 1,
+        "away": 0
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "kickoff": "13:00",
+      "home": "京都",
+      "away": "岡山",
+      "stadium": "サンガS",
+      "matchday": "第20節第1日",
+      "competition": "J1",
+      "category": "J1",
+      "categoryColor": "#003087"
     }
   ]
 }
